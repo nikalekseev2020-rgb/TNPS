@@ -746,7 +746,7 @@
           '<text x="256" y="295" font-family="sans-serif" font-size="148" font-weight="800" fill="#ffffff" text-anchor="middle">tNPS</text>' +
           '<text x="256" y="385" font-family="sans-serif" font-size="68" font-weight="600" fill="#94a3b8" text-anchor="middle">&amp; SL</text>' +
           '</svg>';
-        var iconUrl = 'data:image/svg+xml;base64,' + btoa(unescape(encodeURIComponent(svgIcon)));
+       var iconUrl = './icon-192.png';
 
         byId('icon-placeholder').href = iconUrl;
         byId('apple-icon-placeholder').href = iconUrl;
@@ -769,7 +769,7 @@
         };
 
         var manifestBlob = new Blob([JSON.stringify(manifest)], { type: 'application/manifest+json' });
-        byId('manifest-placeholder').href = URL.createObjectURL(manifestBlob);
+      byId('manifest-placeholder').href = './manifest.json';
       } catch (e) {}
     })();
   </script>
